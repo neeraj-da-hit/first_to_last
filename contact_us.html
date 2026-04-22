@@ -330,7 +330,60 @@
                 © 2024 FIRST TO LAST CLEANING AND HOSPITALITY W.L.L. All rights reserved.
             </div>
         </div>
-    </footer>
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-primary/40 backdrop-blur-sm z-[100] flex items-center justify-center hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white p-8 rounded-2xl shadow-2xl max-w-sm w-full text-center transform scale-90 transition-transform duration-300" id="modalContent">
+            <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary">
+                <span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            </div>
+            <h3 class="font-headline-md text-primary mb-2">Request Received!</h3>
+            <p class="font-body-md text-on-surface-variant mb-8">Thank you for choosing First to Last. Our specialists will contact you within 24 hours.</p>
+            <button onclick="closeModal()" class="w-full bg-primary text-white py-3 rounded-lg font-bold hover:brightness-110 transition-all">
+                Return to Site
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const form = document.querySelector('form');
+        const modal = document.getElementById('successModal');
+        const modalContent = document.getElementById('modalContent');
+
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Basic validation check
+                const inputs = form.querySelectorAll('input[required], select[required]');
+                let valid = true;
+                inputs.forEach(input => {
+                    if (!input.value) valid = false;
+                });
+
+                // Show success modal for demo
+                showModal();
+                form.reset();
+            });
+        }
+
+        function showModal() {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.add('opacity-100');
+                modalContent.classList.remove('scale-90');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modal.classList.remove('opacity-100');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-90');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+    </script>
 </body>
 
 </html>
