@@ -108,6 +108,7 @@
             box-shadow: 0px 4px 20px rgba(26, 55, 100, 0.05);
         }
     </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body class="bg-surface font-body-md text-on-surface">
@@ -115,7 +116,8 @@
     <header class="w-full top-0 border-b bg-white border-b border-[#1a3764]/10 shadow-sm sticky z-50">
         <div class="flex justify-between items-center w-full px-8 py-4 max-w-[1280px] mx-auto">
             <div class="flex items-center gap-4">
-                <img src="assets/images/logo.png" alt="First to Last Cleaning and Hospitality Logo" class="h-16 w-auto object-contain">
+                <img src="assets/images/logo.png" alt="First to Last Cleaning and Hospitality Logo"
+                    class="h-16 w-auto object-contain">
             </div>
             <nav class="hidden md:flex items-center gap-8">
                 <a class="font-body-sm text-sm font-medium text-slate-600 hover:text-[#1a3764] transition-colors duration-200"
@@ -138,7 +140,7 @@
     </header>
     <main class="max-w-[1280px] mx-auto px-8 py-unit-xl">
         <!-- Hero Section for Packages -->
-        <div class="text-center mb-unit-xl">
+        <div class="text-center mb-unit-xl" data-aos="fade-up">
             <span class="text-secondary font-label-md uppercase tracking-widest mb-unit-xs block">Premium Service
                 Tiers</span>
             <h1 class="font-headline-xl text-[#1a3764] mb-unit-md">Residential &amp; Commercial Packages</h1>
@@ -267,12 +269,13 @@
                     application for deep pest prevention and hygiene maintenance.</p>
             </div>
         </div>
-        
+
         <!-- Discounted Hourly Rates Table -->
         <div class="mt-unit-xl max-w-4xl mx-auto">
             <div class="text-center mb-unit-lg">
                 <h2 class="font-headline-lg text-[#1a3764]">Hourly Packages & Discounted Rates</h2>
-                <p class="font-body-md text-on-surface-variant">Flexible hourly options for your specific cleaning needs</p>
+                <p class="font-body-md text-on-surface-variant">Flexible hourly options for your specific cleaning needs
+                </p>
             </div>
             <div class="overflow-hidden rounded-xl border border-[#1a3764]/10 bg-white shadow-lg">
                 <table class="w-full text-left border-collapse">
@@ -391,6 +394,15 @@
             </p>
         </div>
     </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+    </script>
 </body>
 
 </html>

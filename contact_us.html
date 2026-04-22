@@ -23,6 +23,7 @@
             box-shadow: 0px 4px 20px rgba(26, 55, 100, 0.05);
         }
     </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -383,6 +384,15 @@
                 modal.classList.add('hidden');
             }, 300);
         }
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
     </script>
 </body>
 

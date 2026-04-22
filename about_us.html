@@ -101,6 +101,7 @@
             font-family: 'Manrope', sans-serif;
         }
     </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body class="bg-white">
@@ -136,7 +137,7 @@
                 data-alt="Modern minimalist living room with bright sunlight streaming through floor-to-ceiling windows, impeccably clean hardwood floors and neutral furniture"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuADgkaKdlt7pNYrvr2qM5zLcqLkLrxGeOJPjT9EH3qEjvWzJEmHgdcWIoRkhqEW45mVagkh96QTRzZsX9JFnlhIzsyOFIw8GDPlyRaggOsMi_U_xH9dt80nGxDp_qMyY5H74otq7rW4YHNsZrxoc2KK3wHzUxEptggN94djxVkVr6w_r_zodhitz_SJv4PcAt2QmyB7pBCGEpsrOZXG-8NUWIHuA17Fw78rn2GM43bi4NLRokWJAYDdoFW6rQV4DTg7VFxOsu4eH1ZB" />
         </div>
-        <div class="relative z-10 max-w-[1280px] mx-auto px-8 w-full">
+        <div class="relative z-10 max-w-[1280px] mx-auto px-8 w-full" data-aos="fade-up">
             <div class="max-w-2xl">
                 <h1 class="font-headline-xl text-headline-xl text-white mb-6">Redefining Excellence in Qatari
                     Hospitality</h1>
@@ -335,6 +336,15 @@
             </div>
         </div>
     </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+    </script>
 </body>
 
 </html>
