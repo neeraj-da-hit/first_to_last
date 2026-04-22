@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .form-shadow {
+            box-shadow: 0px 4px 20px rgba(26, 55, 100, 0.05);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#97f98d",
+                        "on-primary-fixed-variant": "#2b4774",
+                        "tertiary": "#1d2325",
+                        "tertiary-container": "#33393a",
+                        "surface-container-low": "#dff9f2",
+                        "tertiary-fixed": "#dde4e5",
+                        "surface-bright": "#e5fff8",
+                        "error-container": "#ffdad6",
+                        "background": "#e5fff8",
+                        "tertiary-fixed-dim": "#c1c8c9",
+                        "primary-fixed-dim": "#acc7fd",
+                        "on-secondary-fixed-variant": "#00530d",
+                        "on-surface": "#071f1b",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#94f68a",
+                        "on-tertiary-fixed-variant": "#414849",
+                        "on-secondary-fixed": "#002202",
+                        "outline": "#747780",
+                        "on-secondary-container": "#057317",
+                        "on-primary-fixed": "#001b3f",
+                        "primary-fixed": "#d7e2ff",
+                        "on-background": "#071f1b",
+                        "surface-dim": "#c6e0d9",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#cee8e1",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#acc7fd",
+                        "surface-tint": "#445e8e",
+                        "secondary": "#006e15",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1a3764",
+                        "surface-container": "#d9f4ec",
+                        "secondary-fixed-dim": "#7cdc73",
+                        "surface-container-highest": "#cee8e1",
+                        "inverse-surface": "#1e3530",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#161d1e",
+                        "on-tertiary-container": "#9ca2a3",
+                        "on-secondary": "#ffffff",
+                        "primary": "#00214b",
+                        "inverse-on-surface": "#dcf6ef",
+                        "on-primary-container": "#87a1d5",
+                        "surface": "#e5fff8",
+                        "surface-container-high": "#d4eee7",
+                        "on-surface-variant": "#44474f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit-md": "16px",
+                        "unit-xl": "64px",
+                        "unit-xs": "4px",
+                        "unit-lg": "32px",
+                        "margin": "32px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "unit-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "headline-xl": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-surface-bright font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- Top Navigation Bar -->
+    <header class="w-full top-0 border-b border-[#1a3764]/10 bg-white shadow-sm z-50 sticky">
+        <div
+            class="flex justify-between items-center w-full px-8 py-4 max-w-[1280px] mx-auto font-['Manrope'] font-medium text-sm">
+            <div class="flex flex-col">
+                <span class="text-lg font-bold text-[#1a3764] leading-tight">FIRST TO LAST CLEANING AND HOSPITALITY
+                    W.L.L</span>
+                <span class="text-sm font-bold text-[#1a3764] opacity-80">فست تو لاست للتنظيفات والضيافة ذ.م.م</span>
+            </div>
+            <nav class="hidden md:flex gap-unit-lg items-center">
+                <a class="text-slate-600 hover:text-[#1a3764] transition-colors duration-200" href="#">Home</a>
+                <a class="text-slate-600 hover:text-[#1a3764] transition-colors duration-200" href="#">Services</a>
+                <a class="text-slate-600 hover:text-[#1a3764] transition-colors duration-200" href="#">Packages</a>
+                <a class="text-slate-600 hover:text-[#1a3764] transition-colors duration-200" href="#">About</a>
+                <a class="text-[#1a3764] font-bold border-b-2 border-[#1a3764] pb-1" href="#">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button
+                    class="bg-[#1a3764] text-white px-6 py-2 rounded-[4px] font-semibold hover:opacity-90 transition-opacity">Contact
+                    Us</button>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-[1280px] mx-auto px-8 py-unit-xl">
+        <div class="flex flex-col lg:flex-row gap-unit-xl">
+            <!-- Left: Contact Information Cluster -->
+            <div class="w-full lg:w-1/3 space-y-unit-lg">
+                <div class="space-y-unit-sm">
+                    <span class="text-secondary font-label-md bg-secondary-container/20 px-3 py-1 rounded-[2px]">GET IN
+                        TOUCH</span>
+                    <h1 class="font-headline-xl text-primary-container">Excellence in Hospitality &amp; Care</h1>
+                    <p class="font-body-lg text-on-surface-variant">We are here to assist with your cleaning and
+                        hospitality needs. Reach out for a personalized quote or to schedule a service.</p>
+                </div>
+                <div class="grid grid-cols-1 gap-6 pt-4">
+                    <!-- Phone -->
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-lg border border-primary-container/10">
+                        <div class="bg-primary-container/5 p-3 rounded-lg text-primary-container">
+                            <span class="material-symbols-outlined" data-icon="call">call</span>
+                        </div>
+                        <div>
+                            <p class="font-label-sm text-outline uppercase tracking-wider">Phone Support</p>
+                            <p class="font-headline-md text-primary-container">+974 6610 6555</p>
+                            <p class="font-headline-md text-primary-container">+974 7704 5506</p>
+                        </div>
+                    </div>
+                    <!-- Email -->
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-lg border border-primary-container/10">
+                        <div class="bg-primary-container/5 p-3 rounded-lg text-primary-container">
+                            <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                        </div>
+                        <div>
+                            <p class="font-label-sm text-outline uppercase tracking-wider">Email Address</p>
+                            <p class="font-headline-md text-primary-container">info@firsttolastcleaning.com</p>
+                        </div>
+                    </div>
+                    <!-- Address/Location Hint -->
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-lg border border-primary-container/10">
+                        <div class="bg-primary-container/5 p-3 rounded-lg text-primary-container">
+                            <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                        </div>
+                        <div>
+                            <p class="font-label-sm text-outline uppercase tracking-wider">Our Location</p>
+                            <p class="font-headline-md text-primary-container">Doha, State of Qatar</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative Asset -->
+                <div class="relative h-64 w-full rounded-xl overflow-hidden mt-8">
+                    <img alt="Professional hospitality cleaning service"
+                        class="w-full h-full object-cover grayscale-[0.5] opacity-90"
+                        data-alt="Close-up of professional cleaning equipment and supplies in a bright, modern corporate environment with soft sunlight"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeCCybBy19iwqC09oiflqqftFG3387gLTKr6fIFRf-loF4wdg-UE2ASb8Hp1vv7g0ssz62Pah_tLwlN2bF26q6VPRbvHlQRSyFzKF60or-W_Vtc1Wq0ywzLBmzVIiJp7j21Hiqq63pn5DSX-SFsOIJfLlG7IU2JBgGrT1h0y2ePu7hQZ0IFTEgX952aUuQ9q-cW-a_S7z4ja-0hHtoNIJHE7kQqy3AzWR4I_JQvyZ8DBjs0ZcSjiOx8uacIWEPbgYUxw-E0cZuuMbn" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary-container/40 to-transparent"></div>
+                </div>
+            </div>
+            <!-- Right: Booking Form -->
+            <div
+                class="w-full lg:w-2/3 bg-white p-unit-lg lg:p-unit-xl rounded-xl border border-primary-container/5 form-shadow">
+                <div class="mb-unit-lg">
+                    <h2 class="font-headline-lg text-primary-container">Request a Service</h2>
+                    <p class="font-body-md text-on-surface-variant">Fill out the form below and our team will get back
+                        to you within 24 hours.</p>
+                </div>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Name Field -->
+                        <div class="space-y-2">
+                            <label class="font-label-sm text-primary-container" for="name">FULL NAME</label>
+                            <input
+                                class="w-full px-4 py-3 bg-white border border-primary-container/20 rounded-lg focus:ring-2 focus:ring-primary-container focus:border-transparent outline-none transition-all placeholder:text-outline-variant"
+                                id="name" placeholder="John Doe" type="text" />
+                        </div>
+                        <!-- Phone Field -->
+                        <div class="space-y-2">
+                            <label class="font-label-sm text-primary-container" for="phone">PHONE NUMBER</label>
+                            <input
+                                class="w-full px-4 py-3 bg-white border border-primary-container/20 rounded-lg focus:ring-2 focus:ring-primary-container focus:border-transparent outline-none transition-all placeholder:text-outline-variant"
+                                id="phone" placeholder="+974 0000 0000" type="tel" />
+                        </div>
+                        <!-- Service Field -->
+                        <div class="space-y-2">
+                            <label class="font-label-sm text-primary-container" for="service">SERVICE NEEDED</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full px-4 py-3 bg-white border border-primary-container/20 rounded-lg focus:ring-2 focus:ring-primary-container focus:border-transparent outline-none appearance-none transition-all"
+                                    id="service">
+                                    <option disabled="" selected="" value="">Select a Service</option>
+                                    <option value="residential">Residential Cleaning</option>
+                                    <option value="commercial">Commercial Cleaning</option>
+                                    <option value="hospitality">Hospitality Staffing</option>
+                                    <option value="deep-clean">Deep Cleaning Service</option>
+                                    <option value="maintenance">Maintenance Service</option>
+                                </select>
+                                <div
+                                    class="absolute inset-y-0 right-3 flex items-center pointer-events-none text-primary-container">
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Date Field -->
+                        <div class="space-y-2">
+                            <label class="font-label-sm text-primary-container" for="date">PREFERRED DATE</label>
+                            <div class="relative">
+                                <input
+                                    class="w-full px-4 py-3 bg-white border border-primary-container/20 rounded-lg focus:ring-2 focus:ring-primary-container focus:border-transparent outline-none transition-all"
+                                    id="date" type="date" />
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Message Field -->
+                    <div class="space-y-2">
+                        <label class="font-label-sm text-primary-container" for="message">ADDITIONAL NOTES
+                            (OPTIONAL)</label>
+                        <textarea
+                            class="w-full px-4 py-3 bg-white border border-primary-container/20 rounded-lg focus:ring-2 focus:ring-primary-container focus:border-transparent outline-none transition-all placeholder:text-outline-variant"
+                            id="message" placeholder="Tell us more about your requirements..." rows="4"></textarea>
+                    </div>
+                    <!-- Submit -->
+                    <div class="pt-4">
+                        <button
+                            class="w-full md:w-auto bg-secondary text-white px-unit-xl py-4 rounded-lg font-bold hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2"
+                            type="submit">
+                            BOOK NOW
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </form>
+                <div class="mt-10 pt-8 border-t border-primary-container/10 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-center gap-2 text-secondary">
+                        <span class="material-symbols-outlined" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-label-md">Certified Staff</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-secondary">
+                        <span class="material-symbols-outlined" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-label-md">Eco-Friendly Products</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-secondary">
+                        <span class="material-symbols-outlined" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-label-md">24/7 Support</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-secondary">
+                        <span class="material-symbols-outlined" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-label-md">Qatari Market Specialists</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Map Section -->
+    <section class="w-full bg-white py-unit-xl">
+        <div class="max-w-[1280px] mx-auto px-8">
+            <div class="rounded-xl overflow-hidden border border-primary-container/10 h-[400px] relative grayscale">
+                <img alt="Map of Doha" class="w-full h-full object-cover"
+                    data-alt="Stylized monochromatic map view of Doha city with clean lines and subtle blue highlights"
+                    data-location="Doha"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtVkx5lyX4jMllNoavBdZ1YSwQYqPdtga-CTCmoYoyGNaWsV4IPkyb9fGNGPZAn3Qd3cR-fIlKm3nNyntrSmoSquHhRyk_fCkoPlHx9DgJ-JNX45qLzaRdcL3HOQRXxPtgPSB3ViNU_rgGV2HusxEok9ptc-FlecOZcueWExpX3FafvUy7mUh_SBUnIRgph3IcWX-hBnY0NLwhgUXlIb1vhQoBC7L2QmReDWqhtRETT3Phk2Iqjpz0bt7fqSj-RSOvUM-IbtH4-IHh" />
+                <div class="absolute inset-0 bg-primary-container/5 pointer-events-none"></div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                    <div class="bg-primary-container text-white p-3 rounded-full shadow-lg pulse-animation">
+                        <span class="material-symbols-outlined" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">location_on</span>
+                    </div>
+                    <div class="mt-2 bg-white px-4 py-2 rounded-lg shadow-md border border-primary-container/10">
+                        <span class="font-label-md text-primary-container">FIRST TO LAST HEADQUARTERS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="w-full border-t border-[#1a3764]/10 bg-[#F0F6F7]">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-[1280px] mx-auto font-['Manrope'] text-sm text-[#071F1B]">
+            <div class="mb-6 md:mb-0">
+                <p class="font-bold text-[#1a3764] text-lg">FIRST TO LAST CLEANING</p>
+                <p class="text-slate-500 mt-2">Professionalism from start to finish.</p>
+            </div>
+            <div class="flex gap-unit-lg items-center">
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all" href="#">Privacy
+                    Policy</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all" href="#">Terms of
+                    Service</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all" href="#">FAQ</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all" href="#">Careers</a>
+            </div>
+            <div class="mt-8 md:mt-0 text-slate-500">
+                © 2024 FIRST TO LAST CLEANING AND HOSPITALITY W.L.L. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

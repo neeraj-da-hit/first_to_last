@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#97f98d",
+                        "on-primary-fixed-variant": "#2b4774",
+                        "tertiary": "#1d2325",
+                        "tertiary-container": "#33393a",
+                        "surface-container-low": "#dff9f2",
+                        "tertiary-fixed": "#dde4e5",
+                        "surface-bright": "#e5fff8",
+                        "error-container": "#ffdad6",
+                        "background": "#e5fff8",
+                        "tertiary-fixed-dim": "#c1c8c9",
+                        "primary-fixed-dim": "#acc7fd",
+                        "on-secondary-fixed-variant": "#00530d",
+                        "on-surface": "#071f1b",
+                        "surface-dim": "#c6e0d9",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#cee8e1",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#acc7fd",
+                        "surface-tint": "#445e8e",
+                        "secondary": "#006e15",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1a3764",
+                        "surface-container": "#d9f4ec",
+                        "secondary-fixed-dim": "#7cdc73",
+                        "surface-container-highest": "#cee8e1",
+                        "inverse-surface": "#1e3530",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#161d1e",
+                        "on-tertiary-container": "#9ca2a3",
+                        "on-secondary": "#ffffff",
+                        "primary": "#00214b",
+                        "inverse-on-surface": "#dcf6ef",
+                        "on-primary-container": "#87a1d5",
+                        "surface": "#e5fff8",
+                        "surface-container-high": "#d4eee7",
+                        "on-surface-variant": "#44474f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit-md": "16px",
+                        "unit-xl": "64px",
+                        "unit-xs": "4px",
+                        "unit-lg": "32px",
+                        "margin": "32px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "unit-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "headline-xl": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .premium-shadow {
+            box-shadow: 0px 4px 20px rgba(26, 55, 100, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface">
+    <!-- TopNavBar -->
+    <header class="w-full top-0 border-b bg-white border-b border-[#1a3764]/10 shadow-sm sticky z-50">
+        <div class="flex justify-between items-center w-full px-8 py-4 max-w-[1280px] mx-auto">
+            <div class="flex flex-col">
+                <span class="text-lg font-bold text-[#1a3764] leading-tight">FIRST TO LAST CLEANING AND HOSPITALITY
+                    W.L.L</span>
+                <span class="text-xs text-secondary font-medium tracking-wide">Professional Standard Excellence</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="font-body-sm text-sm font-medium text-slate-600 hover:text-[#1a3764] transition-colors duration-200"
+                    href="#">Home</a>
+                <a class="font-body-sm text-sm font-medium text-slate-600 hover:text-[#1a3764] transition-colors duration-200"
+                    href="#">Services</a>
+                <a class="font-body-sm text-sm font-bold border-b-2 border-[#1a3764] pb-1 text-[#1a3764]"
+                    href="#">Packages</a>
+                <a class="font-body-sm text-sm font-medium text-slate-600 hover:text-[#1a3764] transition-colors duration-200"
+                    href="#">About</a>
+                <a class="font-body-sm text-sm font-medium text-slate-600 hover:text-[#1a3764] transition-colors duration-200"
+                    href="#">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <span class="hidden lg:block text-sm font-medium text-[#1a3764]">فست تو لاست للتنظيفات والضيافة
+                    ذ.م.م</span>
+                <button
+                    class="bg-primary-container text-on-primary font-label-md px-6 py-2 rounded-lg hover:opacity-90 transition-opacity">Contact
+                    Us</button>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-[1280px] mx-auto px-8 py-unit-xl">
+        <!-- Hero Section for Packages -->
+        <div class="text-center mb-unit-xl">
+            <span class="text-secondary font-label-md uppercase tracking-widest mb-unit-xs block">Premium Service
+                Tiers</span>
+            <h1 class="font-headline-xl text-[#1a3764] mb-unit-md">Residential &amp; Commercial Packages</h1>
+            <p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Structured maintenance solutions designed
+                for consistency, hygiene, and absolute peace of mind. Choose the rhythm that suits your lifestyle.</p>
+        </div>
+        <!-- Pricing Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-unit-lg">
+            <!-- Package 1 -->
+            <div class="bg-white border border-[#1a3764]/10 rounded-lg p-unit-lg flex flex-col premium-shadow">
+                <div class="mb-unit-md">
+                    <h3 class="font-headline-md text-[#1a3764] mb-2">Monthly Package 1</h3>
+                    <div class="flex items-baseline gap-1">
+                        <span class="text-headline-lg font-bold text-[#1a3764]">QR 390</span>
+                        <span class="text-on-surface-variant text-body-sm">/month</span>
+                    </div>
+                </div>
+                <div class="space-y-4 mb-unit-lg flex-grow">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="calendar_month">calendar_month</span>
+                        <span class="font-body-md text-on-surface">4 visits / month</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="event_repeat">event_repeat</span>
+                        <span class="font-body-md text-on-surface">1 visit / week</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span class="font-body-md text-on-surface">Professional Staff</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span class="font-body-md text-on-surface">Standard Cleaning Supplies</span>
+                    </div>
+                </div>
+                <button
+                    class="w-full py-3 bg-primary-container text-on-primary font-label-md rounded hover:opacity-90 transition-opacity">Select
+                    Package</button>
+            </div>
+            <!-- Package 2 - Featured -->
+            <div
+                class="bg-white border-2 border-secondary rounded-lg p-unit-lg flex flex-col premium-shadow relative transform md:scale-105 z-10">
+                <div
+                    class="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                    Most Popular</div>
+                <div class="mb-unit-md">
+                    <h3 class="font-headline-md text-[#1a3764] mb-2">Monthly Package 2</h3>
+                    <div class="flex items-baseline gap-1">
+                        <span class="text-headline-lg font-bold text-[#1a3764]">QR 790</span>
+                        <span class="text-on-surface-variant text-body-sm">/month</span>
+                    </div>
+                </div>
+                <div class="space-y-4 mb-unit-lg flex-grow">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="calendar_month">calendar_month</span>
+                        <span class="font-body-md text-on-surface">8 visits / month</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="event_repeat">event_repeat</span>
+                        <span class="font-body-md text-on-surface">2 visits / week</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary" data-icon="verified">verified</span>
+                        <span class="font-body-md text-on-surface">Priority Scheduling</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span class="font-body-md text-on-surface">Full Equipment Set</span>
+                    </div>
+                </div>
+                <button
+                    class="w-full py-3 bg-secondary text-on-secondary font-label-md rounded hover:opacity-90 transition-opacity">Book
+                    Popular</button>
+            </div>
+            <!-- Package 3 -->
+            <div class="bg-white border border-[#1a3764]/10 rounded-lg p-unit-lg flex flex-col premium-shadow">
+                <div class="mb-unit-md">
+                    <h3 class="font-headline-md text-[#1a3764] mb-2">Monthly Package 3</h3>
+                    <div class="flex items-baseline gap-1">
+                        <span class="text-headline-lg font-bold text-[#1a3764]">QR 1100</span>
+                        <span class="text-on-surface-variant text-body-sm">/month</span>
+                    </div>
+                </div>
+                <div class="space-y-4 mb-unit-lg flex-grow">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="calendar_month">calendar_month</span>
+                        <span class="font-body-md text-on-surface">12 visits / month</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="event_repeat">event_repeat</span>
+                        <span class="font-body-md text-on-surface">3 visits / week</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="workspace_premium">workspace_premium</span>
+                        <span class="font-body-md text-on-surface">Dedicated Specialist Team</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span class="font-body-md text-on-surface">Advanced Sanitation Protocol</span>
+                    </div>
+                </div>
+                <button
+                    class="w-full py-3 bg-primary-container text-on-primary font-label-md rounded hover:opacity-90 transition-opacity">Inquire
+                    Now</button>
+            </div>
+        </div>
+        <!-- Additional Services Note -->
+        <div
+            class="bg-[#F0F6F7] border-l-4 border-secondary p-unit-md rounded-r-lg max-w-2xl mx-auto flex items-center gap-4">
+            <span class="material-symbols-outlined text-secondary text-3xl"
+                data-icon="medical_services">medical_services</span>
+            <div>
+                <p class="font-body-md font-semibold text-[#1a3764]">Enhance Your Cleanliness</p>
+                <p class="font-body-sm text-on-surface-variant">Gel Treatment available for an additional 50 QAR per
+                    application for deep pest prevention and hygiene maintenance.</p>
+            </div>
+        </div>
+        <!-- Asymmetric Detail Section -->
+        <section class="mt-unit-xl grid grid-cols-1 lg:grid-cols-2 gap-unit-lg items-center">
+            <div class="relative h-[400px] rounded-xl overflow-hidden shadow-xl">
+                <img alt="Professional cleaning" class="w-full h-full object-cover"
+                    data-alt="Close-up of professional cleaning staff in white uniform using high-quality microfiber cloth on a pristine marble kitchen island in a luxury home"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq3mWqLXkc1lZs-ENupH6cqnvB9HLxj3U3QFMuDkdqFn1TzLQjMXqDdnEBTRacE1V8ra83ngxmI-uoWlRqSCTi5CCH_yYI58kEFMhw8QtgJJi4UnSQZDK3BYMQp4LqEa6I8ZGuKjF0nKERulbJLgPAZyJrT9JvPRbVxvuvbskpa8tRVRE0gbpjcNue3reGmRcTQLUlqb0p5tQEtUObZ4IKM9ZENcsvCNCwD7sDAu99wLLvF6gQ9vVWkXlEg1KGGM7Eln1Q_XDNYNIh" />
+                <div class="absolute inset-0 bg-primary-container/20"></div>
+            </div>
+            <div class="space-y-6">
+                <h2 class="font-headline-lg text-[#1a3764]">Why First To Last?</h2>
+                <div class="space-y-4">
+                    <div class="flex gap-4">
+                        <div class="bg-surface-container-high p-2 rounded h-fit">
+                            <span class="material-symbols-outlined text-[#1a3764]"
+                                data-icon="verified_user">verified_user</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-[#1a3764]">Fully Certified Staff</h4>
+                            <p class="font-body-sm text-on-surface-variant">Every team member is rigorously trained and
+                                background-checked for your security and service quality.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="bg-surface-container-high p-2 rounded h-fit">
+                            <span class="material-symbols-outlined text-[#1a3764]" data-icon="eco">eco</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-[#1a3764]">Eco-Friendly Commitment</h4>
+                            <p class="font-body-sm text-on-surface-variant">We utilize high-end, environmentally
+                                responsible cleaning agents that are safe for pets and children.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="bg-surface-container-high p-2 rounded h-fit">
+                            <span class="material-symbols-outlined text-[#1a3764]" data-icon="schedule">schedule</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-[#1a3764]">Consistent Scheduling</h4>
+                            <p class="font-body-sm text-on-surface-variant">Our fixed packages ensure you never have to
+                                worry about finding an available slot during peak hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full border-t bg-[#F0F6F7] border-[#1a3764]/10">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-[1280px] mx-auto gap-8">
+            <div class="flex flex-col items-center md:items-start">
+                <span class="font-bold text-[#1a3764] text-lg">FIRST TO LAST CLEANING AND HOSPITALITY W.L.L</span>
+                <p class="text-xs text-on-surface-variant mt-2 max-w-xs text-center md:text-left">The standard of
+                    hospitality and cleaning excellence in Qatar. Your trust is our foundation.</p>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all text-sm font-body-sm"
+                    href="#">Privacy Policy</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all text-sm font-body-sm"
+                    href="#">Terms of Service</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all text-sm font-body-sm"
+                    href="#">FAQ</a>
+                <a class="text-slate-500 hover:text-[#1a3764] hover:underline transition-all text-sm font-body-sm"
+                    href="#">Careers</a>
+            </div>
+            <p class="text-sm text-slate-500 font-body-sm text-center md:text-right">
+                © 2024 FIRST TO LAST CLEANING AND HOSPITALITY W.L.L. <br class="md:hidden" />All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
